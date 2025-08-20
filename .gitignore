@@ -1,0 +1,6 @@
+credentials.json
+*.log
+prompt
+devenv
+results
+*.env
